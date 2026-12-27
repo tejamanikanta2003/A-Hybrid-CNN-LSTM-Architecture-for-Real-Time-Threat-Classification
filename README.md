@@ -191,9 +191,9 @@ Confidence: 99.28%
 ## Author & Supervision
 
 **Chintala Teja Manikanta**  
-M.Tech in Computer Science and Engineering (Reg No: `CH.SC.P2CSE25010`)  
-Amrita School of Computing, Amrita Vishwa Vidyapeetham, Chennai  
+
+
 Email: `chintala.tejamanikanta@gmail.com`  
-**Advisor:** Dr. Natarajan Somasundaram, Associate Professor, Dept. of CSE
+
 
 > *AI-Driven Network Intrusion Detection Systems: A Hybrid CNN-LSTM Architecture for Real-Time Threat Classification*
